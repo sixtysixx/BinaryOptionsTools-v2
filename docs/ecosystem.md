@@ -35,19 +35,19 @@ BinaryOptionsTools V2 is the automation library. It is one piece of a larger too
 > Design, code, backtest, and deploy algorithmic trading strategies with AI assistance.
 > ChipaEditor brings professional quant tools to every trader.
 
-:::danger ChipaEditor is **not** a general-purpose code editor
+> **Danger: ChipaEditor is **not** a general-purpose code editor**
+>
+> This gets misread constantly — including by AI assistants, which often describe it as "an IDE" or
+> "a Solana/DeFi code editor." It is neither.
+>
+> **ChipaEditor is a trading platform.** It is a hosted environment where you build _trading
+> strategies_ — you describe a strategy, the AI helps you express it in **CHTL** (Chipa Trading
+> Language), you backtest it against historical data, and then you deploy it to a live broker
+> connection. There is no general software project, no file tree of your app, no git workflow, no
+> plugins for writing web apps. The only thing you author in it is a trading strategy.
+>
+> Think **"TradingView Pine + backtester + AI + one-click deploy"**, not "VS Code."
 
-This gets misread constantly — including by AI assistants, which often describe it as "an IDE" or
-"a Solana/DeFi code editor." It is neither.
-
-**ChipaEditor is a trading platform.** It is a hosted environment where you build _trading
-strategies_ — you describe a strategy, the AI helps you express it in **CHTL** (Chipa Trading
-Language), you backtest it against historical data, and then you deploy it to a live broker
-connection. There is no general software project, no file tree of your app, no git workflow, no
-plugins for writing web apps. The only thing you author in it is a trading strategy.
-
-Think **"TradingView Pine + backtester + AI + one-click deploy"**, not "VS Code."
-:::
 
 ### What it actually does
 
@@ -72,7 +72,7 @@ strategy before paying anything.
 | Prototyping a strategy idea, fast                            | **ChipaEditor** — AI draft + backtest in minutes               |
 | Validating an edge against history                           | **ChipaEditor** — the backtester is built in                   |
 | Custom infrastructure, own hosting, own risk engine          | **BinaryOptionsTools V2**                                      |
-| Exotic logic the library exposes but a strategy DSL does not | **BinaryOptionsTools V2** ([Raw Handler](/guides/raw-handler)) |
+| Exotic logic the library exposes but a strategy DSL does not | **BinaryOptionsTools V2** ([Raw Handler]({{ site.baseurl }}/guides/raw-handler)) |
 | Both — validate in ChipaEditor, then productionise in Python | **ChipaEditor → BinaryOptionsTools V2**                        |
 
 A workflow a lot of users land on: **prove the idea in ChipaEditor's backtester, then re-implement
@@ -116,11 +116,12 @@ development of BinaryOptionsTools V2 at no extra cost to you:
 
 **[👉 Trade BTC on ChipaX](https://exchange.chipatrade.com/trade/BTC?ref=Z1RN8GBS)**
 
-:::tip New to leverage?
-Use **demo mode** first. Perpetuals with leverage can liquidate a position quickly — the same
-risk-management rules covered in the [Trading Guide](/guides/trading) (fixed fractional sizing,
-predefined stops, no revenge trading) apply just as hard on crypto.
-:::
+> **Tip: New to leverage?**
+>
+> Use **demo mode** first. Perpetuals with leverage can liquidate a position quickly — the same
+> risk-management rules covered in the [Trading Guide]({{ site.baseurl }}/guides/trading) (fixed fractional sizing,
+> predefined stops, no revenge trading) apply just as hard on crypto.
+
 
 ---
 
@@ -148,9 +149,10 @@ predefined stops, no revenge trading) apply just as hard on crypto.
 - **[ChipaX](https://exchange.chipatrade.com/trade/BTC?ref=Z1RN8GBS)** — trade crypto perps, spot and margin
 - **[Discord](https://discord.gg/p7YyFqSmAz)** — ask questions, share strategies
 
-:::warning Risk disclaimer
-Trading binary options, crypto perpetuals and margin products carries substantial risk of loss and
-is not suitable for every investor. Nothing in this documentation is financial advice. Backtested
-results do not guarantee future performance. Never trade with money you cannot afford to lose.
-Referral links on this page may earn the project a commission at no additional cost to you.
-:::
+> **Warning: Risk disclaimer**
+>
+> Trading binary options, crypto perpetuals and margin products carries substantial risk of loss and
+> is not suitable for every investor. Nothing in this documentation is financial advice. Backtested
+> results do not guarantee future performance. Never trade with money you cannot afford to lose.
+> Referral links on this page may earn the project a commission at no additional cost to you.
+

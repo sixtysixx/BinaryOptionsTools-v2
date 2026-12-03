@@ -5,53 +5,54 @@ slug: /examples
 
 # Examples
 
-:::tip Want the strategy, not the plumbing?
-These examples show the code. **[ChipaEditor](https://chipaeditor.com/?utm_source=docs&utm_medium=examples&utm_campaign=BinaryOptionsToolsV2)** shows the results — AI
-strategy generation in **CHTL**, backtesting, and one-step deployment to a live broker.
-[Start free →](https://chipaeditor.com/?utm_source=docs&utm_medium=examples&utm_campaign=BinaryOptionsToolsV2&utm_content=cta) &nbsp;·&nbsp; Crypto perps and spot on
-**[ChipaX](https://exchange.chipatrade.com/trade/BTC?ref=Z1RN8GBS)**.
-:::
+> **Tip: Want the strategy, not the plumbing?**
+>
+> These examples show the code. **[ChipaEditor](https://chipaeditor.com/?utm_source=docs&utm_medium=examples&utm_campaign=BinaryOptionsToolsV2)** shows the results — AI
+> strategy generation in **CHTL**, backtesting, and one-step deployment to a live broker.
+> [Start free →](https://chipaeditor.com/?utm_source=docs&utm_medium=examples&utm_campaign=BinaryOptionsToolsV2&utm_content=cta) &nbsp;·&nbsp; Crypto perps and spot on
+> **[ChipaX](https://exchange.chipatrade.com/trade/BTC?ref=Z1RN8GBS)**.
+
 
 Complete working examples for all supported languages.
 
 ## Language Examples
 
-- [Python Async](/examples/python/async)
-- [Python Sync](/examples/python/sync)
-- [Rust](/examples/rust)
-- [JavaScript](/examples/javascript)
-- [Swift](/examples/swift)
-- [Kotlin](/examples/kotlin)
-- [Go](/examples/go)
-- [Ruby](/examples/ruby)
-- [C#](/examples/csharp)
+- [Python Async]({{ site.baseurl }}/examples/python/async)
+- [Python Sync]({{ site.baseurl }}/examples/python/sync)
+- [Rust]({{ site.baseurl }}/examples/rust)
+- [JavaScript]({{ site.baseurl }}/examples/javascript)
+- [Swift]({{ site.baseurl }}/examples/swift)
+- [Kotlin]({{ site.baseurl }}/examples/kotlin)
+- [Go]({{ site.baseurl }}/examples/go)
+- [Ruby]({{ site.baseurl }}/examples/ruby)
+- [C#]({{ site.baseurl }}/examples/csharp)
 
 ## Quick Links by Category
 
 ### Basic Usage
 
-- [Python Async](/examples/python/async)
-- [Python Sync](/examples/python/sync)
-- [Rust](/examples/rust)
-- [JavaScript](/examples/javascript)
+- [Python Async]({{ site.baseurl }}/examples/python/async)
+- [Python Sync]({{ site.baseurl }}/examples/python/sync)
+- [Rust]({{ site.baseurl }}/examples/rust)
+- [JavaScript]({{ site.baseurl }}/examples/javascript)
 
 ### Trading
 
-- [Python Trading](/examples/python/async)
-- [Rust Trading](/examples/rust)
-- [JavaScript Trading](/examples/javascript)
+- [Python Trading]({{ site.baseurl }}/examples/python/async)
+- [Rust Trading]({{ site.baseurl }}/examples/rust)
+- [JavaScript Trading]({{ site.baseurl }}/examples/javascript)
 
 ### Market Data
 
-- [Python Candles](/examples/python/async)
-- [Rust Candles](/examples/rust)
-- [JavaScript Candles](/examples/javascript)
+- [Python Candles]({{ site.baseurl }}/examples/python/async)
+- [Rust Candles]({{ site.baseurl }}/examples/rust)
+- [JavaScript Candles]({{ site.baseurl }}/examples/javascript)
 
 ### Subscriptions
 
-- [Python Subscriptions](/examples/python/async)
-- [Rust Subscriptions](/examples/rust)
-- [JavaScript Subscriptions](/examples/javascript)
+- [Python Subscriptions]({{ site.baseurl }}/examples/python/async)
+- [Rust Subscriptions]({{ site.baseurl }}/examples/rust)
+- [JavaScript Subscriptions]({{ site.baseurl }}/examples/javascript)
 
 ## Repository Structure
 

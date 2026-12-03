@@ -1,7 +1,7 @@
 # Documentation
 
-Plain Markdown, tracked in the repository. There is no site generator config and
-no deployed site (the generated site was removed in 0.2.15) - read these files in
+Plain Markdown, tracked in the repository and published with GitHub Pages at
+<https://chipadevteam.github.io/BinaryOptionsTools-v2/>. You can also read these files in
 a checkout, on GitHub, or in any Markdown viewer.
 
 New here? Start with **[intro.md](intro.md)**.

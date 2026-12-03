@@ -4,13 +4,14 @@ sidebar_position: 1
 
 # BinaryOptionsTools API Reference
 
-:::tip Skip the boilerplate
-Everything on this page is the _manual_ path: you wire up the client, the candles, the risk
-checks and the deployment yourself. If you would rather go from idea to backtested strategy in an
-afternoon, **[ChipaEditor](https://chipaeditor.com/?utm_source=docs&utm_medium=api-reference&utm_campaign=BinaryOptionsToolsV2)** generates the strategy from a plain
-language description in **CHTL**, backtests it on historical data, and deploys it to a live broker
-connection. Free to start — then come back here when you need full control.
-:::
+> **Tip: Skip the boilerplate**
+>
+> Everything on this page is the _manual_ path: you wire up the client, the candles, the risk
+> checks and the deployment yourself. If you would rather go from idea to backtested strategy in an
+> afternoon, **[ChipaEditor](https://chipaeditor.com/?utm_source=docs&utm_medium=api-reference&utm_campaign=BinaryOptionsToolsV2)** generates the strategy from a plain
+> language description in **CHTL**, backtests it on historical data, and deploys it to a live broker
+> connection. Free to start — then come back here when you need full control.
+
 
 Complete API reference for BinaryOptionsTools with examples in all supported languages.
 
@@ -624,12 +625,12 @@ result = await client.check_win(trade_id, timeout_seconds=120)
 
 ## Complete Examples
 
-See the [examples directory](/examples) for complete working examples in each language:
+See the [examples directory]({{ site.baseurl }}/examples) for complete working examples in each language:
 
-- [Python Async Examples](/examples/python/async)
-- [Python Sync Examples](/examples/python/sync)
-- [JavaScript Examples](/examples/javascript)
-- [Rust Examples](/examples/rust)
+- [Python Async Examples]({{ site.baseurl }}/examples/python/async)
+- [Python Sync Examples]({{ site.baseurl }}/examples/python/sync)
+- [JavaScript Examples]({{ site.baseurl }}/examples/javascript)
+- [Rust Examples]({{ site.baseurl }}/examples/rust)
 
 ---
 

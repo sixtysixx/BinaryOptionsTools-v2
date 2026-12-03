@@ -1,37 +1,38 @@
 ---
 sidebar_position: 1
+permalink: /
 ---
 
 # BinaryOptionsTools V2
 
 The most advanced binary options trading library for Python, JavaScript, and Rust.
 
-:::tip Don't want to write the infrastructure yourself?
+> **Tip: Don't want to write the infrastructure yourself?**
+>
+> **[ChipaEditor](https://chipaeditor.com/?utm_source=docs&utm_medium=intro&utm_campaign=BinaryOptionsToolsV2&utm_content=top)** is our AI-powered **algorithmic trading strategy builder** — describe a
+> strategy in plain language, get working **CHTL** code, **backtest it against historical data**, and
+> deploy it to a live broker. Free to start, runs in the browser and on Android.
+>
+> _(ChipaEditor is a trading platform, not a general-purpose code editor — see the
+> [Chipa Ecosystem](/ecosystem) page.)_
+>
+> Trading crypto too? **[ChipaX](https://exchange.chipatrade.com/trade/BTC?ref=Z1RN8GBS)** is our
+> hybrid exchange for **perpetuals, spot and margin** — with demo mode so you can practise first.
 
-**[ChipaEditor](https://chipaeditor.com/?utm_source=docs&utm_medium=intro&utm_campaign=BinaryOptionsToolsV2&utm_content=top)** is our AI-powered **algorithmic trading strategy builder** — describe a
-strategy in plain language, get working **CHTL** code, **backtest it against historical data**, and
-deploy it to a live broker. Free to start, runs in the browser and on Android.
-
-_(ChipaEditor is a trading platform, not a general-purpose code editor — see the
-[Chipa Ecosystem](/ecosystem) page.)_
-
-Trading crypto too? **[ChipaX](https://exchange.chipatrade.com/trade/BTC?ref=Z1RN8GBS)** is our
-hybrid exchange for **perpetuals, spot and margin** — with demo mode so you can practise first.
-:::
 
 ## Getting Started
 
 ### 1. View API Reference
 
-Explore the [API Reference](/api/reference) for complete multi-language documentation with examples in 6 languages.
+Explore the [API Reference]({{ site.baseurl }}/api/reference) for complete multi-language documentation with examples in 6 languages.
 
 ### 2. Learn Trading Strategies
 
-Read the [Trading Guide](/guides/trading) for comprehensive trading strategies and best practices.
+Read the [Trading Guide]({{ site.baseurl }}/guides/trading) for comprehensive trading strategies and best practices.
 
 ### 3. Explore Architecture
 
-Understand the internal workings via the [Data Flow](/architecture/dataflow) and [Project Structure](/architecture/structure) guides.
+Understand the internal workings via the [Data Flow]({{ site.baseurl }}/architecture/dataflow) and [Project Structure]({{ site.baseurl }}/architecture/structure) guides.
 
 ### 4. Build Faster with ChipaEditor
 
@@ -86,9 +87,9 @@ BinaryOptionsTools V2 is one part of a larger toolkit. See the full
 - **[✨ ChipaEditor — AI Strategy Builder](https://chipaeditor.com/?utm_source=docs&utm_medium=intro&utm_campaign=BinaryOptionsToolsV2&utm_content=quicklinks)**
 - **[📈 ChipaX — Trade BTC perps & spot](https://exchange.chipatrade.com/trade/BTC?ref=Z1RN8GBS)**
 - [Chipa Ecosystem](/ecosystem)
-- [API Reference](/api/reference)
-- [Python API](/api/python)
-- [Examples](/examples)
+- [API Reference]({{ site.baseurl }}/api/reference)
+- [Python API]({{ site.baseurl }}/api/python)
+- [Examples]({{ site.baseurl }}/examples)
 - [GitHub Repository](https://gitlab.chipatrade.com/chipadevorg/BinaryOptionsTools-v2/-/tree/synced/master)
 - [Discord Community](https://discord.gg/p7YyFqSmAz)
 - [PyPI Package](https://pypi.org/project/BinaryOptionsToolsV2/)

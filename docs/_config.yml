@@ -1,0 +1,16 @@
+title: BinaryOptionsTools-v2
+description: High-performance suite for binary options automation.
+theme: jekyll-theme-primer
+baseurl: /BinaryOptionsTools-v2
+url: https://chipadevteam.github.io
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-titles-from-headings
+  - jekyll-default-layout
+relative_links:
+  enabled: true
+  collections: false
+exclude:
+  - data
+  - assets/images/*.psd
